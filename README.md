@@ -1,1 +1,1 @@
-Live Link - https://fabulous-jalebi-9dc54c.netlify.app/
+Live Link - https://wheather-app0.netlify.app/
